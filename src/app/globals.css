@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+@import "../styles/variables.css";
+@import "../styles/animations.css";
+@import "../styles/utilities.css";
+
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,25 @@
+export const AUTH_CONTENT = {
+  login: {
+    title: "User Login",
+    identifierPlaceholder: "Phone number or Email",
+    passwordPlaceholder: "Password",
+    registerLabel: "Create Account",
+    registerHref: "/register",
+    forgotPasswordLabel: "Forgot Password?",
+    submitLabel: "LOGIN",
+    successMessage: "Welcome back! You are signed in.",
+  },
+  register: {
+    title: "Register",
+    usernamePlaceholder: "Username",
+    emailPlaceholder: "Email or Phone No",
+    passwordPlaceholder: "Password",
+    confirmPasswordPlaceholder: "Confirm Password",
+    submitLabel: "Register",
+    switchPrompt: "Already have an account?",
+    switchLinkLabel: "Login",
+    switchHref: "/login",
+    passwordMismatchError: "Passwords do not match.",
+    successMessage: "Account created! You can now log in.",
+  },
+} as const;

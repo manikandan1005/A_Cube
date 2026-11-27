@@ -1,0 +1,11 @@
+:root {
+  --brand-primary: #f1062d;
+  --brand-primary-hover: #d10527;
+  --brand-rose: #efa4b1;
+  --brand-ink: #0f172a;
+  --brand-surface-light: #ffffff;
+  --brand-surface-muted: #f8fafc;
+  --brand-surface-dark: #000000;
+  --brand-border-light: #e2e8f0;
+  --brand-border-dark: #1e293b;
+}
